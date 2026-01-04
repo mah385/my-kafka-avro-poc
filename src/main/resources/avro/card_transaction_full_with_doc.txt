@@ -1,0 +1,168 @@
+{
+  "type": "record",
+  "name": "CardTransaction",
+  "namespace": "com.bank.transactions",
+  "doc": "Card transaction record generated from mainframe layout",
+  "fields": [
+    {
+      "name": "source",
+      "type": "string",
+      "doc": "Denotes PIN or Signature Transaction"
+    },
+    {
+      "name": "bankNumber",
+      "type": "string",
+      "doc": "Bank number"
+    },
+    {
+      "name": "effectiveDate",
+      "type": "string",
+      "doc": "Business effective date in Julian format (YYYYDDD)"
+    },
+    {
+      "name": "transactionPostingIndicator",
+      "type": "string",
+      "doc": "Credit or Debit indicator (C/D)"
+    },
+    {
+      "name": "transactionTypeCode",
+      "type": "string",
+      "doc": "Transaction type code"
+    },
+    {
+      "name": "transactionAmount",
+      "type": "string",
+      "doc": "Transaction amount"
+    },
+    {
+      "name": "accountNumber",
+      "type": "string",
+      "doc": "Account number"
+    },
+    {
+      "name": "transactionFlavor",
+      "type": "string",
+      "doc": "Indicates ONUS, NETWORK, ATM, PIN etc"
+    },
+    {
+      "name": "cardNumber",
+      "type": "string",
+      "doc": "Card number"
+    },
+    {
+      "name": "transactionDate",
+      "type": "string",
+      "doc": "Transaction date in MMDD format"
+    },
+    {
+      "name": "transactionDescription",
+      "type": "string",
+      "doc": "Transaction / merchant description"
+    },
+    {
+      "name": "authCode",
+      "type": "string",
+      "doc": "Authorization code"
+    },
+    {
+      "name": "authDate",
+      "type": "string",
+      "doc": "Authorization date in YYYYMMDD format"
+    },
+    {
+      "name": "authTime",
+      "type": "string",
+      "doc": "Authorization time in HHMMSS format"
+    },
+    {
+      "name": "mccCode",
+      "type": "string",
+      "doc": "Merchant Category Code"
+    },
+    {
+      "name": "visaTranId",
+      "type": "string",
+      "doc": "VISA transaction identifier"
+    },
+    {
+      "name": "utr",
+      "type": "string",
+      "doc": "Unique Transaction Reference"
+    },
+    {
+      "name": "muiIndicator",
+      "type": "string",
+      "doc": "Multiple Usage Indicator (N, Y, X)"
+    },
+    {
+      "name": "multiShipmentIndicator",
+      "type": "string",
+      "doc": "Multi-shipment sequence indicator"
+    },
+    {
+      "name": "networkType",
+      "type": "string",
+      "doc": "Transaction routing network type (VSN or VCN)"
+    },
+    {
+      "name": "originalOrReversalIndicator",
+      "type": "string",
+      "doc": "Indicates original or reversal transaction"
+    },
+    {
+      "name": "transactionTypeVisa",
+      "type": "string",
+      "doc": "VISA transaction type code"
+    },
+    {
+      "name": "currencyConversionRateDecimalPosition",
+      "type": "string",
+      "doc": "Decimal position for currency conversion rate"
+    },
+    {
+      "name": "currencyConversionRate",
+      "type": "string",
+      "doc": "Currency conversion rate"
+    },
+    {
+      "name": "traceNumber",
+      "type": "string",
+      "doc": "System generated transaction trace number"
+    },
+    {
+      "name": "localTransactionDatetime",
+      "type": "string",
+      "doc": "Local transaction date and time (YYYYMMDDHHMM)"
+    },
+    {
+      "name": "settlementDate",
+      "type": "string",
+      "doc": "Transaction settlement date"
+    },
+    {
+      "name": "merchantCategoryCode",
+      "type": "string",
+      "doc": "Merchant category code"
+    },
+    {
+      "name": "retrievalReferenceNumber",
+      "type": "string",
+      "doc": "Transaction retrieval reference number"
+    },
+    {
+      "name": "cardAcceptorTerminalId",
+      "type": "string",
+      "doc": "Card acceptor terminal identifier"
+    },
+    {
+      "name": "cardAcceptorId",
+      "type": "string",
+      "doc": "Card acceptor identifier"
+    },
+    {
+      "name": "terminalEntryCapability",
+      "type": "string",
+      "doc": "Terminal entry capability indicator"
+    }
+  ]
+}

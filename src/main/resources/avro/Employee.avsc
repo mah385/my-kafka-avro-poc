@@ -1,0 +1,28 @@
+{
+  "type": "record",
+  "name": "Employee",
+  "namespace": "com.example.mykafkaavropoc.avrodto",
+  "fields": [
+    {
+      "name": "id",
+      "type": "string"
+    },
+    {
+      "name": "firstName",
+      "type": "string"
+    },
+    {
+      "name": "middleName",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "lastName",
+      "type": "string"
+    },
+    {
+      "name": "emailId",
+      "type": "string"
+    }
+  ]
+}
